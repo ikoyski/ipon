@@ -168,3 +168,7 @@ The **About us** tab (`viewAbout()`) reads the `ABOUT` constant near the top of 
 - Editing existing transactions (currently delete and re-add)
 - Cost-averaging view for regular investment contributions
 - Per-category trends over time
+
+## Homelab deployment context
+
+Before changing hosting, deployment, ingress or monitoring, read the private `ikoyski/myhomelab` repository's `docs/agent-start-here.md` and `docs/repository-catalog.md`, then inspect the corresponding guest deployment files and live host. This repository owns application code, not the complete homelab runtime definition. Do not infer private host details or claim live health from source/CI alone. Keep private deployment data and credentials out of this repository.

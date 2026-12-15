@@ -172,3 +172,11 @@ There is nothing to install. Edit `index.html` and reload. See `CLAUDE.md` for t
 ## License
 
 Personal project. Add a license before sharing it more widely.
+
+## Homelab deployment context
+
+Ipon is a self-contained static frontend. Its homelab static copy is served from the shared Pages host at `https://pages.ikoyski.top/ipon/`; application data is browser-local and is not stored by the Pages host.
+
+Private deployment owner: `ikoyski/myhomelab`, `pve/prod-pve/` and the host-local `pages/ipon/` directory.
+
+This repository owns application source and tests. The private homelab repository owns the deployment definition, host assignment, mounts, ingress and operational status. Read `ikoyski/myhomelab/docs/agent-start-here.md` and `docs/repository-catalog.md` there before changing deployment behavior. If the private repository is unavailable, do not guess internal hostnames, addresses, ports, mount paths, secrets or live health. Keep private homelab configuration, credentials, host allowlists, certificates and tunnel tokens out of this repository.
